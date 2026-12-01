@@ -1,0 +1,23 @@
+node_modules/
+dist/
+remote-script/TabletMixer/logs/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Local planning, design-tool and assistant notes (kept on disk, not published)
+CLAUDE.md
+.claude/
+PLAN.md
+FINDINGS.md
+PRODUCT.md
+DESIGN.md
+.impeccable/
+docs/
+remote-script/TabletMixer/.github/
+
+# Android build output
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
